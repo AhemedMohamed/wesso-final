@@ -1,6 +1,6 @@
 // إعدادات الموقع — وضع التجربة يفتح بعد دقيقة واحدة من تحميل الصفحة.
 const TEST = false; // true للتجربة بس (العداد دقيقة). رجّعها false قبل الرفع
-const SONG = new Audio().canPlayType('audio/mpeg') ? 'music/song.mp3' : 'music/song.m4a'; // الأغنية بصيغتين
+ const SONG = new Audio().canPlayType('audio/mpeg') ? 'song.mp3' : 'song.m4a'; // الأغنية بصيغتين 
 const VOICE_NOTE = 'audio/voice-note.mp3'; // ضع تسجيلك هنا اختياريًا.
 
 let LETTER = '';
